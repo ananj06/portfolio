@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --background: #242426;
+    --text: #b5b5b5;
+}
+
+.light {
+    --background: #b5b5b5;
+    --text: #242426;
+}
+
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: 'montserrat';
+    margin: 0;
+}
+
+
+main {
+    margin-inline: auto;  
+    padding-inline: 14vw;
+    margin-top: 7vw;
+}
+
+/* text edits */
+h1 {
+    font-size: 30px;
+    display: inline-block;
+    width: fit-content;
+    font-weight: 400;
+    margin-bottom: 0.5vw;
+}
+
+h2 {
+    font-size: 19px;
+    font-weight: 300;
+    margin-bottom: 0.5vw;
+    margin-top: 2vw;
+}
+
+p,li {
+    font-size: 15px;
+    font-weight: 200;
+}
+
+ul {
+    padding-left: 0;
+}
+
+li {
+    margin-bottom: 3px;
+    text-align: justify;
+}
+
+
+.title {
+    list-style: none;
+    margin-bottom: 3px;
+}
+
+.description {
+    list-style-type: "- ";
+    margin-left: 24px;
+    margin-bottom: 25px;
+}
+
+.title p{
+    font-size: 17px;
+    font-weight: 200;
+    margin-bottom: 5vw;
+}
+
+/* navbar */
+.corner {
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 5vw;
+    margin-top: 2vw;
+}
+
+a {
+    color: inherit;         
+    text-decoration: none; 
+  }
+
+/* title */
+
+
+
+/* current and previous */
+.columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15vw;
+    max-width: 60vw;
+    hyphens: auto;
+    overflow-wrap: break-word;
+}
+
+.columns li,ul,p {
+    word-spacing: -1px;
+}
+
+/* education */
+ .education li {
+    margin-bottom: 2px;
+ }
+
+.blog {
+    margin-top: 5vw;
+}
+
+/* footer */
+
+.ftr {
+    margin: 6vw 30vw 2vw 42vw;
+}
+
+footer button {
+    display: block;
+    margin: 2vw 5vw 3vw auto;
+}
+
+#themes {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+#themes img{
+    width: 32px;
+}
+
+.moon {
+    display: none;
+}
+
+.light .sun {
+    display: none;
+}
+
+.light .moon {
+    display: inline;
+}
